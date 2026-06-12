@@ -2525,5 +2525,663 @@
     "page": 80,
     "source": "pymupdf",
     "text": "Forms \n1. Annual Salary Certificate format for Visa services \n2. Monthly Salary Certificate format for Visa services \n3. Bonafide Certificate format for Visa services \n4. Medical Certificate format for registration service \n5. Medical Certificate format for Visa service \n6. Mutual Consent format for Visa Service/ Exit Permit of \nminors"
+  },
+  {
+    "chunk_id": "bb70ba11ae78",
+    "pdf": "PageIndex_doc",
+    "page": 1,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 1 \n \n \n \n \n \nPageIndex \nRAG System \n \n \nAI-Powered PDF Question Answering Platform \n \nPDF \nEmbedding \nFAISS \nAI Answer \n \nFast  •  Accurate  •  Offline AI \n \n \n \n \n AI Document Intelligence  |  Python  •  Flask  •  FAISS  •  Ollama \n \n \nOPEN TECHNOLOGY GROUP (OTG) \nNational Informatics Centre"
+  },
+  {
+    "chunk_id": "0c2e3bd7f5d2",
+    "pdf": "PageIndex_doc",
+    "page": 2,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 2 \n \n    TABLE OF CONTENTS \n \n \n \n01 \nExecutive Summary \n02 \nProject Overview \n03 \nObjectives \n04 \nTechnology Stack \n05 \nSystem Workflow \n06 \nEnterprise Architecture \n07 \nModule Explanation \n08 \nRAG Pipeline Explanation \n09 \nFAISS Vector Database Workflow \n10 \nOllama Integration \n11 \nAPI Flow Architecture \n12 \nSecurity Architecture \n13 \nDeployment Architecture \n14 \nMonitoring and Logging \n15 \nPerformance Optimization \n16 \nFolder Structure \n \n17"
+  },
+  {
+    "chunk_id": "d6fed485b8dd",
+    "pdf": "PageIndex_doc",
+    "page": 2,
+    "source": "pymupdf",
+    "text": "nitoring and Logging \n15 \nPerformance Optimization \n16 \nFolder Structure \n \n17 \nFuture Enhancements \n18 \nFinal Output / Result  Conclusion \n19 \n \nConclusion"
+  },
+  {
+    "chunk_id": "bcafe92ed24d",
+    "pdf": "PageIndex_doc",
+    "page": 3,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 3 \n \n  01  EXECUTIVE SUMMARY \n \nThis project is an Enterprise-grade PDF-based RAG (Retrieval-Augmented \nGeneration) AI chatbot system developed using Python, Flask, FAISS Vector \nDatabase, and Ollama Local LLM. \n \n  The System Allows Users To \n▸ Upload PDF documents \n▸ Convert PDF content into embeddings \n▸ Store embeddings in FAISS vector database \n▸ Perform semantic and keyword-based retrieval \n▸ Generate accurate AI responses from uploaded PDF"
+  },
+  {
+    "chunk_id": "014f3b8a5cd3",
+    "pdf": "PageIndex_doc",
+    "page": 3,
+    "source": "pymupdf",
+    "text": "and keyword-based retrieval \n▸ Generate accurate AI responses from uploaded PDFs only \n▸ Prevent hallucinations using strict validation logic \n \n \n  The Solution Is Optimized \n▸ High-speed retrieval \n▸ Offline local AI execution \n▸ Secure enterprise environments \n▸ Accurate document question answering \n▸ Lightweight deployment \n \n \n \n \n  The Enterprise-grade PDF RAG AI Chatbot Executive Summary Content \n▸ Outline key features and benefits of the PDF RAG system. \n▸ Describe technical architecture and compon"
+  },
+  {
+    "chunk_id": "1da03cf5f266",
+    "pdf": "PageIndex_doc",
+    "page": 3,
+    "source": "pymupdf",
+    "text": "nd benefits of the PDF RAG system. \n▸ Describe technical architecture and component interactions succinctly. \n▸ Highlight security, offline, and enterprise deployment advantages. \n▸ Draft a concise executive summary and next-step recommendations. \n▸ Provide usage scenarios and example user workflows"
+  },
+  {
+    "chunk_id": "98e8c2aae2d0",
+    "pdf": "PageIndex_doc",
+    "page": 4,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 4 \n \n \n \n  02  PROJECT OVERVIEW \n \nThe project implements a complete Retrieval-Augmented Generation (RAG) \narchitecture. PageIndex RAG is designed to answer questions directly from \nuploaded PDF documents, combining semantic vector search using FAISS with \nlocal Large Language Models running through Ollama. \n \n  Core Functionalities \n \nFeature \nDescription \nPDF Upload \nUpload enterprise documents \nPDF Parsing \nExtract text using PyPDF \nSmart Chun"
+  },
+  {
+    "chunk_id": "b9f4cfdf130f",
+    "pdf": "PageIndex_doc",
+    "page": 4,
+    "source": "pymupdf",
+    "text": "Upload enterprise documents \nPDF Parsing \nExtract text using PyPDF \nSmart Chunking \nSplit documents into meaningful chunks \nEmbedding Generation \nCreate vector embeddings using Ollama \nFAISS Storage \nStore embeddings in vector database \nSemantic Search \nRetrieve relevant chunks \nRaw Search \nExact phrase and keyword matching \nAI Response Generation \nGenerate context-aware answers \nValidation Layer \nPrevent invalid AI responses \nREST API \nFlask API for frontend communication"
+  },
+  {
+    "chunk_id": "e47e38c53110",
+    "pdf": "PageIndex_doc",
+    "page": 4,
+    "source": "pymupdf",
+    "text": "REST API \nFlask API for frontend communication"
+  },
+  {
+    "chunk_id": "46c1d0cbd259",
+    "pdf": "PageIndex_doc",
+    "page": 5,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 5 \n \n \n \n  03  OBJECTIVES \n \n  Primary Goals \n▸ Build a lightweight enterprise AI assistant \n▸ Achieve fast PDF-based search retrieval \n▸ Minimize hallucination issues \n▸ Support local offline AI execution \n▸ Create secure document intelligence platform \n▸ Provide accurate contextual answers \n \n  Business Benefits \n \nBenefit \nImpact \nFaster Document Search \nReduces research time \nsignificantly \nReduced Manual Effort \nAutomated document Q&A \nSecur"
+  },
+  {
+    "chunk_id": "c30306a278ba",
+    "pdf": "PageIndex_doc",
+    "page": 5,
+    "source": "pymupdf",
+    "text": "search time \nsignificantly \nReduced Manual Effort \nAutomated document Q&A \nSecure Local Processing \nNo cloud data exposure \nEnterprise Knowledge \nAutomation \nScale AI across departments \nScalable AI Architecture \nGrows with organizational \nneeds"
+  },
+  {
+    "chunk_id": "851f371393aa",
+    "pdf": "PageIndex_doc",
+    "page": 6,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 6 \n \n \n \n  04  TECHNOLOGY STACK \n \nTechnology \nPurpose \nPython \nCore backend language \nFlask \nWeb framework and API server \nFAISS \nHigh-speed vector similarity search \nOllama \nLocal LLM inference engine \nnomic-embed-text / mxbai-embed-\nlarge \nEmbedding model \nllama3.2:3b / Mistral \nLightweight response generation \nmodel \nNumPy \nVector processing \nRequests \nAPI communication \nPyPDF \nPDF text extraction \nHTML/CSS/JS \nFrontend UI \n \n  Why These Tech"
+  },
+  {
+    "chunk_id": "99e74ff649ff",
+    "pdf": "PageIndex_doc",
+    "page": 6,
+    "source": "pymupdf",
+    "text": "cation \nPyPDF \nPDF text extraction \nHTML/CSS/JS \nFrontend UI \n \n  Why These Technologies? \n \n FAISS — Ultra-fast vector similarity search; scales to millions of \nembeddings. \nOllama — Runs AI models 100% locally; zero cloud cost, full data \nprivacy. \nnomic-embed-text — State-of-the-art semantic understanding for \nretrieval quality. \nMistral / llama3.2:3b— Fast, low-latency response generation with \nminimal resources. \nFlask — Lightweight backend APIs for upload and chat functionality."
+  },
+  {
+    "chunk_id": "b4c5df5dfe0f",
+    "pdf": "PageIndex_doc",
+    "page": 6,
+    "source": "pymupdf",
+    "text": "ghtweight backend APIs for upload and chat functionality."
+  },
+  {
+    "chunk_id": "b6f4ac38b947",
+    "pdf": "PageIndex_doc",
+    "page": 7,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 7 \n \n  05  SYSTEM WORKFLOW \n \nThe complete end-to-end workflow from PDF ingestion to AI answer delivery:"
+  },
+  {
+    "chunk_id": "3ae44633fed0",
+    "pdf": "PageIndex_doc",
+    "page": 8,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 8 \n  06  ENTERPRISE ARCHITECTURE"
+  },
+  {
+    "chunk_id": "142a0ceecfc9",
+    "pdf": "PageIndex_doc",
+    "page": 9,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 9 \n \n  07  MODULE EXPLANATION \n \n▸ This project is built using a Flask-based backend where app.py acts as the \nmain controller for handling user requests. When a user uploads a PDF \nthrough the /upload_pdf endpoint, app.py forwards the file to ingest.py, which \nprocesses the document and builds a FAISS vector index from the extracted \ntext.  \n▸ For user queries, the /chat endpoint in app.py sends the input to rag.py, \nwhere the RAG pipeline is ex"
+  },
+  {
+    "chunk_id": "e8da71a4167a",
+    "pdf": "PageIndex_doc",
+    "page": 9,
+    "source": "pymupdf",
+    "text": "chat endpoint in app.py sends the input to rag.py, \nwhere the RAG pipeline is executed. The pipeline follows multiple stages \nincluding Direct QA, Exact Entry matching, Section-based retrieval, Vector \nsimilarity search using FAISS, and finally an LLM fallback for generating \naccurate responses when retrieval is insufficient. \n▸ Overall, ingest.py is responsible for preparing and indexing PDF data, while \nrag.py handles intelligent retrieval and response generation, making the \nsystem an efficient PDF-based"
+  },
+  {
+    "chunk_id": "df1a4748302d",
+    "pdf": "PageIndex_doc",
+    "page": 9,
+    "source": "pymupdf",
+    "text": "ent retrieval and response generation, making the \nsystem an efficient PDF-based AI chatbot. \n \n \n \n \nModule \nFile \nResponsibility \nAPI Server \napp.py \nFlask REST API — upload and chat \nendpoints \nPDF Ingestion \ningest.py \nPDF parsing, chunking, and \nembedding generation \nRAG Engine \nrag.py \nVector search, keyword search, and \nLLM answer generation \nFrontend \ntemplates/ \nHTML/CSS/JS chat and upload UI \n \n  Module Interaction Flow \n \n 1.  app.py  receives /upload_pdf → calls ingest.py → FAISS index is \nbuilt"
+  },
+  {
+    "chunk_id": "da74662492d7",
+    "pdf": "PageIndex_doc",
+    "page": 9,
+    "source": "pymupdf",
+    "text": "w \n \n 1.  app.py  receives /upload_pdf → calls ingest.py → FAISS index is \nbuilt. \n2.  app.py  receives /chat query → calls rag.py ask() → returns JSON \nanswer. \n3.  rag.py  runs Direct QA → Exact Entry → Section → Vector → LLM \nfallback pipeline. \n4.  ingest.py → builds FAISS index from PDFs"
+  },
+  {
+    "chunk_id": "c55201d719a1",
+    "pdf": "PageIndex_doc",
+    "page": 10,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 10 \n \n \n  08  RAG PIPELINE EXPLANATION \n \n \nStage \nStep \nDescription \nIngestion \n1. Extract \npdfplumber extracts raw text and tables from \nPDF pages \nIngestion \n2. Section \nSplit \nRegex detects UPPERCASE headers to split \ndocument sections \nIngestion \n3. Chunk \nQ/A, numbered, bullet, and plain section \nchunkers run per section \nIngestion \n4. Embed \nOllama generates vector embeddings for \neach chunk \nIngestion \n5. Index \nFAISS IndexFlatIP stores L"
+  },
+  {
+    "chunk_id": "a4d78a9e34c2",
+    "pdf": "PageIndex_doc",
+    "page": 10,
+    "source": "pymupdf",
+    "text": "ctor embeddings for \neach chunk \nIngestion \n5. Index \nFAISS IndexFlatIP stores L2-normalised \nvectors \nRetrieval \n6. Query \nEmbed \nUser query is embedded using the same \nmodel \nRetrieval \n7. Vector \nSearch \nTop-k nearest chunks retrieved by cosine \nsimilarity \nRetrieval \n8. \nKeyword \nBoost \nKeyword-scored chunks added to candidate \npool \nAnswer \n9. QA \nExtraction \nRegex extracts Q/A pair answers from \ncandidate chunks \nAnswer \n10. LLM \nGeneration \nOllama LLM generates final answer from \ncontext window \nAnsw"
+  },
+  {
+    "chunk_id": "313234d8378b",
+    "pdf": "PageIndex_doc",
+    "page": 10,
+    "source": "pymupdf",
+    "text": "0. LLM \nGeneration \nOllama LLM generates final answer from \ncontext window \nAnswer \n11. \nValidation \nNot-found patterns rejected; hallucinations \nfiltered"
+  },
+  {
+    "chunk_id": "526ecdd4f330",
+    "pdf": "PageIndex_doc",
+    "page": 11,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 11 \n \n  09  FAISS VECTOR DATABASE WORKFLOW \n \n \nPhase \nAction \nIndex Build \nConvert each chunk to float32 embedding \nvector \nIndex Build \nL2-normalise all vectors (faiss.normalize_L2) \nIndex Build \nAdd to IndexFlatIP (inner product = cosine on \nnormalised vectors) \nIndex Build \nPersist as index.faiss + chunks.txt \nQuery \nEmbed user query with same model \nQuery \nL2-normalise query vector \nQuery \nSearch top-k by inner product similarity (≥ 0.25 \nth"
+  },
+  {
+    "chunk_id": "cc809d65f525",
+    "pdf": "PageIndex_doc",
+    "page": 11,
+    "source": "pymupdf",
+    "text": "malise query vector \nQuery \nSearch top-k by inner product similarity (≥ 0.25 \nthreshold) \nQuery \nMerge vector results with keyword-scored \ncandidates \n \n  Embedding Model \n \nModel \nPurpose \nnomic-embed-text \nSemantic embedding for retrieval \nmxbai-embed-large \nAlternative high-quality embedding \nmodel"
+  },
+  {
+    "chunk_id": "48119967e4f9",
+    "pdf": "PageIndex_doc",
+    "page": 12,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 12 \n \n \n  10  OLLAMA INTEGRATION \n \n \n \nEndpoint \nPort \nPurpose \napi/embeddings \n11434 \nGenerate vector embeddings for \nchunks and queries \napi/generate \n11434 \nGenerate natural language \nanswers from context \n \n \n  LLM Model \n \nModel \nPurpose \nllama3.2:3b \nGenerate AI responses \n(lightweight, fast) \nMistral \nAlternative fast local answer \ngeneration model \n \n \n  Advantages of Local Ollama Execution \n▸ Fully local execution — zero cloud API cost"
+  },
+  {
+    "chunk_id": "a489925c356f",
+    "pdf": "PageIndex_doc",
+    "page": 12,
+    "source": "pymupdf",
+    "text": "ntages of Local Ollama Execution \n▸ Fully local execution — zero cloud API cost \n▸ No external data dependency or network latency \n▸ Secure for sensitive enterprise documents \n▸ Faster inference on local hardware \n▸ Supports air-gapped / offline deployment"
+  },
+  {
+    "chunk_id": "303ce9748c22",
+    "pdf": "PageIndex_doc",
+    "page": 13,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 13 \n \n  11  API FLOW ARCHITECTURE \n \n \nThe system is built using a Flask-based API architecture that handles both \nPDF ingestion and user interaction through separate workflows. In the Upload \nAPI Flow, the user uploads a PDF file from the frontend form, which is sent to \nthe /upload_pdf endpoint using a POST request. The backend saves the file to \ndisk and triggers the process_pdfs() function, which extracts and processes the \ndocument content."
+  },
+  {
+    "chunk_id": "7c9c864ea942",
+    "pdf": "PageIndex_doc",
+    "page": 13,
+    "source": "pymupdf",
+    "text": "he process_pdfs() function, which extracts and processes the \ndocument content. After processing, the system generates embeddings and \nbuilds a FAISS index for efficient semantic search and retrieval. \n \n \n \n  Upload API Flow \n \nFrontend Upload Form \n▼ \n/upload_pdf  (POST) \n▼ \nSave PDF to disk \n▼ \nprocess_pdfs() \n▼ \nCreate FAISS Index \n \n \n  Chat API Flow \n \nUser Question (Frontend) \n▼ \n/chat  (POST) \n▼ \nask(query) \n▼ \nRetrieval Engine \n▼ \nLLM Generation \n▼ \nJSON Response"
+  },
+  {
+    "chunk_id": "04500a665c22",
+    "pdf": "PageIndex_doc",
+    "page": 13,
+    "source": "pymupdf",
+    "text": "Engine \n▼ \nLLM Generation \n▼ \nJSON Response"
+  },
+  {
+    "chunk_id": "564f49b0e70a",
+    "pdf": "PageIndex_doc",
+    "page": 14,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 14 \n \n  12  SECURITY ARCHITECTURE \n \n \nThe system is designed with a strong focus on data privacy and controlled \nAI behavior, ensuring secure processing of sensitive documents within a local \nenvironment. All AI operations are performed using local model execution, \npreventing any cloud-based data leakage and keeping information fully on-\npremise. Context validation mechanisms are applied so that responses are \nstrictly generated from uploaded P"
+  },
+  {
+    "chunk_id": "f47f330145f2",
+    "pdf": "PageIndex_doc",
+    "page": 14,
+    "source": "pymupdf",
+    "text": "mechanisms are applied so that responses are \nstrictly generated from uploaded PDF content, reducing hallucination and \nensuring factual accuracy \n \n \n \n \nSecurity Feature \nPurpose \nLocal AI Execution \nPrevent cloud data leakage — all \nprocessing on-premise \nContext Validation \nPrevent hallucination — answers sourced \nfrom PDF only \nRestricted Prompting \nLLM instructed to avoid outside knowledge \nControlled Retrieval \nOnly PDF chunks used as context — no \nweb lookups \nAPI Isolation \nFlask API runs on intern"
+  },
+  {
+    "chunk_id": "0cf017c72ea9",
+    "pdf": "PageIndex_doc",
+    "page": 14,
+    "source": "pymupdf",
+    "text": "hunks used as context — no \nweb lookups \nAPI Isolation \nFlask API runs on internal network port only \n \n \n  Enterprise Security Benefits \n \n  \n▸ Sensitive document protection — data never leaves the server. \n▸ Offline deployment support — fully operational without internet. \n▸ Internal network compatible — no firewall exceptions required. \n▸ Reduced external attack surface — no third-party AI API keys."
+  },
+  {
+    "chunk_id": "b4587d94b92a",
+    "pdf": "PageIndex_doc",
+    "page": 15,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 15 \n \n  13  DEPLOYMENT ARCHITECTURE \n \n \nThe system follows a lightweight local deployment architecture where the \nclient interacts through a browser interface, which communicates with a Flask \nbackend server running on port 8003. The Flask server acts as the central \nprocessing layer, handling both PDF ingestion and user query requests. For AI-\nbased response generation, it connects to the Ollama AI engine running locally \non port 11434, which p"
+  },
+  {
+    "chunk_id": "d6db7810352e",
+    "pdf": "PageIndex_doc",
+    "page": 15,
+    "source": "pymupdf",
+    "text": "ion, it connects to the Ollama AI engine running locally \non port 11434, which processes prompts and generates context-aware outputs. \nThe system also relies on a FAISS vector database stored in the vector_db/ \ndirectory for fast semantic search and retrieval of relevant PDF chunks. \n \n \n \n \nCLIENT BROWSER \n▼ \nFLASK SERVER  (PORT 8003) \n▼ \nOLLAMA AI ENGINE  (PORT \n11434) \n▼ \nFAISS INDEX  (vector_db/) \n \n \n \n  Production Hardware Requirements \n \nComponent \nRecommended Spec \nRAM \n16 GB+ \nCPU \n8 Cores \nGPU \nOp"
+  },
+  {
+    "chunk_id": "de22f8646a05",
+    "pdf": "PageIndex_doc",
+    "page": 15,
+    "source": "pymupdf",
+    "text": "Requirements \n \nComponent \nRecommended Spec \nRAM \n16 GB+ \nCPU \n8 Cores \nGPU \nOptional (accelerates Ollama \ninference) \nStorage \nSSD (fast FAISS index load) \nOS \nLinux / KaliLinux"
+  },
+  {
+    "chunk_id": "686adf3f2de6",
+    "pdf": "PageIndex_doc",
+    "page": 16,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 16 \n \n  14  MONITORING AND LOGGING \n \n \nThe system includes a built-in logging mechanism to ensure better \noperational visibility and easier debugging of the RAG pipeline. It records \nimportant runtime events such as user queries, the type of retrieval used (vector \nsearch, keyword match, or direct QA), retrieved context chunks, raw responses \ngenerated by the Ollama model, embedding-related errors, and any issues \nencountered during PDF upload a"
+  },
+  {
+    "chunk_id": "fe5aed8eb363",
+    "pdf": "PageIndex_doc",
+    "page": 16,
+    "source": "pymupdf",
+    "text": "model, embedding-related errors, and any issues \nencountered during PDF upload and processing. This helps in tracking system \nbehavior and identifying performance or data-related issues. \n \n \n  Current Logging \n \nThe system already logs the following events for operational visibility: \n▸ User queries \n▸ Retrieval type (vector / keyword / QA) \n▸ Context chunk output \n▸ Raw AI response from Ollama \n▸ Embedding errors \n▸ PDF upload errors \n \n \n Recommended Enhancements \n \nTool \nPurpose \nStructured Logging \nJSO"
+  },
+  {
+    "chunk_id": "49e442f5a4a4",
+    "pdf": "PageIndex_doc",
+    "page": 16,
+    "source": "pymupdf",
+    "text": "errors \n \n \n Recommended Enhancements \n \nTool \nPurpose \nStructured Logging \nJSON-formatted logs for machine parsing \nELK Stack \nCentralized log aggregation and search \nPrometheus \nMetrics collection (latency, error rate) \nGrafana \nVisual dashboards for real-time monitoring \nRequest Tracing \nEnd-to-end query trace IDs"
+  },
+  {
+    "chunk_id": "81b3101de4b8",
+    "pdf": "PageIndex_doc",
+    "page": 17,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 17 \n \n  15  PERFORMANCE OPTIMIZATION \n \n \nThe system incorporates multiple optimization techniques to improve \nretrieval accuracy, response speed, and overall AI performance. Embedding \nnormalization is applied to enhance cosine similarity calculations during vector \nsearch. Query type detection helps route user queries through the fastest and \nmost suitable retrieval path, improving efficiency. A raw search priority \nmechanism is used to acceler"
+  },
+  {
+    "chunk_id": "7de9f17a588a",
+    "pdf": "PageIndex_doc",
+    "page": 17,
+    "source": "pymupdf",
+    "text": "path, improving efficiency. A raw search priority \nmechanism is used to accelerate exact phrase matching, while a vector similarity \nthreshold of 0.25 helps filter out irrelevant results and reduce retrieval noise. \nAdditionally, chunk filtering ensures that only highly relevant context is passed to \nthe LLM, improving response quality and reducing unnecessary token usage. A \nvalidation layer is also included to minimize hallucinated outputs after response \ngeneration. \n \n  Optimizations Implemented \n \nOpt"
+  },
+  {
+    "chunk_id": "e9ac02d96f04",
+    "pdf": "PageIndex_doc",
+    "page": 17,
+    "source": "pymupdf",
+    "text": "inated outputs after response \ngeneration. \n \n  Optimizations Implemented \n \nOptimization \nBenefit \nEmbedding Normalization \nBetter cosine similarity accuracy \nQuery Type Detection \nRoutes queries to fastest retrieval path \nRaw Search Priority \nImproved exact phrase matching speed \nVector Similarity Threshold \n(0.25) \nNoise reduction in retrieved chunks \nChunk Filtering \nOnly high-relevance chunks passed to \nLLM \nValidation Layer \nReduces hallucination post-generation \n \n  Planned Future Optimizations \n \n▸"
+  },
+  {
+    "chunk_id": "80fe0bafdcff",
+    "pdf": "PageIndex_doc",
+    "page": 17,
+    "source": "pymupdf",
+    "text": "r \nReduces hallucination post-generation \n \n  Planned Future Optimizations \n \n▸ Async PDF processing for large document batches \n▸ GPU acceleration for Ollama inference \n▸ Redis embedding cache for repeated queries \n▸ Multi-threaded embedding generation \n▸ Incremental FAISS index updates \n▸ Hybrid reranking with cross-encoder models"
+  },
+  {
+    "chunk_id": "a369f05c0fdf",
+    "pdf": "PageIndex_doc",
+    "page": 18,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 18 \n \n  16  FOLDER STRUCTURE \n \n \nproject/ \n│ \n├── app.py              ← Flask API server \n├── ingest.py           ← PDF ingestion & FAISS indexing \n├── rag.py              ← Retrieval & answer generation \n│ \n├── data/ \n│    └── [uploaded PDFs] \n│ \n├── vector_db/ \n│    ├── index.faiss    ← FAISS vector index \n│    └── chunks.txt     ← Raw chunk text store \n│ \n├── templates/ \n│    ├── upload.html \n│    └── chat.html \n│ \n└── static/ \n     └── [CSS"
+  },
+  {
+    "chunk_id": "489d1d08b254",
+    "pdf": "PageIndex_doc",
+    "page": 18,
+    "source": "pymupdf",
+    "text": "lates/ \n│    ├── upload.html \n│    └── chat.html \n│ \n└── static/ \n     └── [CSS / JS assets] \n \n \n \n \n \nThe project is organized using a modular folder structure to separate API \nhandling, PDF processing, retrieval logic, frontend templates, and vector \ndatabase storage. This structure improves maintainability, scalability, and easier \ndeployment. The following section provides a detailed explanation of the project \nfolder structure, describing the purpose and functionality of each file and \ndirectory used"
+  },
+  {
+    "chunk_id": "c0c6f7794fe9",
+    "pdf": "PageIndex_doc",
+    "page": 18,
+    "source": "pymupdf",
+    "text": "ture, describing the purpose and functionality of each file and \ndirectory used in the RAG-based AI chatbot system. \n \n \n📂 app.py \nThe main Flask application file that acts as the API server. It handles frontend requests such as PDF \nuploads and chat queries, manages API routes, and connects the frontend with the ingestion and retrieval \nmodules. \n \n📂 ingest.py \nResponsible for the PDF ingestion pipeline. It extracts text from uploaded PDF files, performs text \ncleaning and chunking, generates embeddings, a"
+  },
+  {
+    "chunk_id": "f4788f0705d7",
+    "pdf": "PageIndex_doc",
+    "page": 18,
+    "source": "pymupdf",
+    "text": "ploaded PDF files, performs text \ncleaning and chunking, generates embeddings, and builds the FAISS vector index used for semantic \nretrieval."
+  },
+  {
+    "chunk_id": "52a18de92420",
+    "pdf": "PageIndex_doc",
+    "page": 19,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 19 \n📂 rag.py \nImplements the Retrieval-Augmented Generation (RAG) pipeline. It processes user queries, performs \nkeyword and vector-based retrieval, validates context, and generates AI responses using the Ollama \nLLM. \n \n📂 data/ \nStores all uploaded PDF documents. These files act as the primary knowledge source for the chatbot and \nare processed during ingestion. \nContents: \n \nUploaded PDF files  \n \nSource documents for indexing  \n \n📂 Vector_db"
+  },
+  {
+    "chunk_id": "15707205cdba",
+    "pdf": "PageIndex_doc",
+    "page": 19,
+    "source": "pymupdf",
+    "text": "tents: \n \nUploaded PDF files  \n \nSource documents for indexing  \n \n📂 Vector_db \nContains the vector database and processed text chunks used for semantic search and retrieval. \nFiles: \n \nindex.faiss → Stores FAISS vector embeddings  \n \nchunks.txt → Stores chunked text extracted from PDFs  \n \n📂 Templates/ \nContains frontend HTML templates used for the web interface. \nFiles: \n \nupload.html → PDF upload interface  \n \nchat.html → Chatbot interaction page  \n \n📂 Static/ \nStores static frontend assets require"
+  },
+  {
+    "chunk_id": "e01b9409d581",
+    "pdf": "PageIndex_doc",
+    "page": 19,
+    "source": "pymupdf",
+    "text": "→ Chatbot interaction page  \n \n📂 Static/ \nStores static frontend assets required by the web application. \nContents: \n \nCSS stylesheets  \n \nJavaScript files  \n \nImages or UI resources"
+  },
+  {
+    "chunk_id": "b849e9cd860e",
+    "pdf": "PageIndex_doc",
+    "page": 20,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 20 \n \n  17  FUTURE ENHANCEMENTS \n \n \nThe system is designed with a scalable architecture that supports future \nexpansion and advanced enterprise features. Several enhancements are \nplanned to improve security, usability, intelligence, retrieval quality, and \ndeployment flexibility. Authentication mechanisms such as multi-user login and \nrole-based access control (RBAC) can be integrated to support secure enterprise \naccess management. OCR capabil"
+  },
+  {
+    "chunk_id": "adc45ff80136",
+    "pdf": "PageIndex_doc",
+    "page": 20,
+    "source": "pymupdf",
+    "text": ") can be integrated to support secure enterprise \naccess management. OCR capabilities are also planned to enable processing of \nscanned and image-based PDF documents that currently cannot be extracted \nusing standard text parsing methods. \n \nTo improve accessibility and user interaction, future versions may include \nmultilingual embedding and response generation support, along with voice-based \nchatbot interaction. Additional AI intelligence features such as automatic \ndocument summarization and conversatio"
+  },
+  {
+    "chunk_id": "bf20fbc6948d",
+    "pdf": "PageIndex_doc",
+    "page": 20,
+    "source": "pymupdf",
+    "text": "intelligence features such as automatic \ndocument summarization and conversation memory across sessions are planned \nto provide more contextual and personalized responses. Retrieval accuracy can \nbe further enhanced using advanced reranking techniques with cross-encoder \nmodels. \n \n \n \nCategory \nEnhancement \nAuthentication \nMulti-user login with role-based access control \n(RBAC) \nDocument Support \nOCR integration for scanned / image PDFs \nMultilingual \nMulti-language embedding and response support \nInterfa"
+  },
+  {
+    "chunk_id": "4781f44a2ea3",
+    "pdf": "PageIndex_doc",
+    "page": 20,
+    "source": "pymupdf",
+    "text": "image PDFs \nMultilingual \nMulti-language embedding and response support \nInterface \nVoice chatbot interface integration \nIntelligence \nDocument summarization module \nIntelligence \nConversation memory across sessions \nRetrieval \nAdvanced reranking with cross-encoder models \nInfrastructure \nKubernetes container orchestration deployment \nInfrastructure \nAPI gateway integration for enterprise SSO"
+  },
+  {
+    "chunk_id": "e837558b5318",
+    "pdf": "PageIndex_doc",
+    "page": 21,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 21 \n \n \n \n \n  18  Final Ouput / Results  \n \n \nThe attached screenshots illustrate the frontend upload interface, \nsuccessful PDF ingestion workflow, chatbot interaction window, and generated \nresponses based on document retrieval. These outputs confirm that the system \noperates correctly and efficiently in a local deployment environment."
+  },
+  {
+    "chunk_id": "9e4880ef2a92",
+    "pdf": "PageIndex_doc",
+    "page": 22,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 22 \n \nThe chatbot conversation screenshots show how the system accepts user \nqueries, retrieves relevant information from the uploaded PDF, and generates \naccurate context-aware responses using the implemented RAG pipeline. These \noutputs confirm the successful integration of PDF ingestion, semantic retrieval, \nand AI-based response generation within the application."
+  },
+  {
+    "chunk_id": "071c1e43b22d",
+    "pdf": "PageIndex_doc",
+    "page": 23,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 23 \n \n  19  CONCLUSION \n \nPageIndex RAG provides a fast and accurate AI document question-answering \nsystem using local embeddings, FAISS vector search, and lightweight LLMs. The \nsystem supports fully offline operation and delivers precise, validated answers \nfrom uploaded PDF documents. \n \n  Architecture Summary \n \nLayer \nTechnology \nRole \nIngestion \npdfplumber + \nChunkers \nExtract, clean, and split PDF \ncontent \nEmbedding \nOllama + nomic-\nembe"
+  },
+  {
+    "chunk_id": "5566bdaa3e9a",
+    "pdf": "PageIndex_doc",
+    "page": 23,
+    "source": "pymupdf",
+    "text": "hunkers \nExtract, clean, and split PDF \ncontent \nEmbedding \nOllama + nomic-\nembed-text \nGenerate semantic vector \nrepresentations \nStorage \nFAISS IndexFlatIP \nMillisecond-speed vector \nsimilarity search \nRetrieval \nVector + Keyword \nHybrid \nHigh-recall relevant chunk \nretrieval \nGeneration \nOllama + Mistral/phi3 \nContext-grounded answer \ngeneration \nValidation \nPattern matching + \nthreshold \nHallucination prevention \n \n  Suitable Deployment Contexts \n \n▸ Government organizations and public sector bodies \n▸"
+  },
+  {
+    "chunk_id": "08213a439699",
+    "pdf": "PageIndex_doc",
+    "page": 23,
+    "source": "pymupdf",
+    "text": "e Deployment Contexts \n \n▸ Government organizations and public sector bodies \n▸ Enterprise knowledge management systems \n▸ Research and academic document search platforms \n▸ Legal and compliance document Q&A \n▸ HR policy and internal procedure assistants \n▸ Secure internal AI portals \n \n System Architecture Flow: \nPDF  →  Text Extraction  →  Chunking  →  Embeddings  →  FAISS DB  \n→  Retrieval  →  LLM  →  Answer \n \nPageIndex RAG System  |  Open Technology Group  |  National Informtics Centre"
+  },
+  {
+    "chunk_id": "5c61d76766bd",
+    "pdf": "PageIndex_doc",
+    "page": 23,
+    "source": "pymupdf",
+    "text": "System  |  Open Technology Group  |  National Informtics Centre"
+  },
+  {
+    "chunk_id": "e883da80abce",
+    "pdf": "PageIndex_doc",
+    "page": 24,
+    "source": "pymupdf",
+    "text": "PageIndex  RAG System  |  Open Technology Group \nNIC  |  Page 24"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 1]\n|   0 | 1                                |\n|----:|:---------------------------------|\n|  01 | Executive Summary                |\n|  02 | Project Overview                 |\n|  03 | Objectives                       |\n|  04 | Technology Stack                 |\n|  05 | System Workflow                  |\n|  06 | Enterprise Architecture          |\n|  07 | Module Explanation               |\n|  08 | RAG Pipeline Explanation         |\n|  09 | FAISS Vector Database Workflow   |\n|  10 | Ollama Integration"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "|\n|  09 | FAISS Vector Database Workflow   |\n|  10 | Ollama Integration               |\n|  11 | API Flow Architecture            |\n|  12 | Security Architecture            |\n|  13 | Deployment Architecture          |\n|  14 | Monitoring and Logging           |\n|  15 | Performance Optimization         |\n|  16 | Folder Structure                 |\n|  17 | Future Enhancements              |\n|  18 | Final Output / Result Conclusion |\n|  19 | Conclusion                       |"
+  },
+  {
+    "chunk_id": "64665043c142",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "ion |\n|  19 | Conclusion                       |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 2]\n| Feature                | Description                            |\n|:-----------------------|:---------------------------------------|\n| PDF Upload             | Upload enterprise documents            |\n| PDF Parsing            | Extract text using PyPDF               |\n| Smart Chunking         | Split documents into meaningful chunks |\n| Embedding Generation   | Create vector embeddings using Ollama  |\n| FAISS Storage          | Store embeddings in vector database    |\n| Semantic Search        |"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "e          | Store embeddings in vector database    |\n| Semantic Search        | Retrieve relevant chunks               |\n| Raw Search             | Exact phrase and keyword matching      |\n| AI Response Generation | Generate context-aware answers         |\n| Validation Layer       | Prevent invalid AI responses           |\n| REST API               | Flask API for frontend communication   |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 3]\n| Benefit                         | Impact                              |\n|:--------------------------------|:------------------------------------|\n| Faster Document Search          | Reduces research time significantly |\n| Reduced Manual Effort           | Automated document Q&A              |\n| Secure Local Processing         | No cloud data exposure              |\n| Enterprise Knowledge Automation | Scale AI across departments         |\n| Scalable AI Architecture        | Grows with organizatio"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "departments         |\n| Scalable AI Architecture        | Grows with organizational needs     |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 4]\n| Technology                            | Purpose                               |\n|:--------------------------------------|:--------------------------------------|\n| Python                                | Core backend language                 |\n| Flask                                 | Web framework and API server          |\n| FAISS                                 | High-speed vector similarity search   |\n| Ollama                                | Local LLM inference engine            |\n| nomic-em"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "| Local LLM inference engine            |\n| nomic-embed-text / mxbai-embed- large | Embedding model                       |\n| llama3.2:3b / Mistral                 | Lightweight response generation model |\n| NumPy                                 | Vector processing                     |\n| Requests                              | API communication                     |\n| PyPDF                                 | PDF text extraction                   |\n| HTML/CSS/JS"
+  },
+  {
+    "chunk_id": "64665043c142",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "| PDF text extraction                   |\n| HTML/CSS/JS                           | Frontend UI                           |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 5]\n| Module        | File       | Responsibility                                           |\n|:--------------|:-----------|:---------------------------------------------------------|\n| API Server    | app.py     | Flask REST API - upload and chat endpoints               |\n| PDF Ingestion | ingest.py  | PDF parsing, chunking, and embedding generation          |\n| RAG Engine    | rag.py     | Vector search, keyword search, and LLM answer generation |\n| Frontend      | templates/ | HTML/CSS/JS chat and"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "and LLM answer generation |\n| Frontend      | templates/ | HTML/CSS/JS chat and upload UI                           |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 6]\n| Stage     | Step               | Description                                                       |\n|:----------|:-------------------|:------------------------------------------------------------------|\n| Ingestion | 1. Extract         | pdfplumber extracts raw text and tables from PDF pages            |\n| Ingestion | 2. Section Split   | Regex detects UPPERCASE headers to split document sections        |\n| Ingestion | 3. Chunk           | Q/A, numbered, bullet, and plain section chunkers run p"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "n | 3. Chunk           | Q/A, numbered, bullet, and plain section chunkers run per section |\n| Ingestion | 4. Embed           | Ollama generates vector embeddings for each chunk                 |\n| Ingestion | 5. Index           | FAISS IndexFlatIP stores L2-normalised vectors                    |\n| Retrieval | 6. Query Embed     | User query is embedded using the same model                       |\n| Retrieval | 7. Vector Search   | Top-k nearest chunks retrieved by cosine similarity               |\n| Retri"
+  },
+  {
+    "chunk_id": "64665043c142",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "| Top-k nearest chunks retrieved by cosine similarity               |\n| Retrieval | 8. Keyword Boost   | Keyword-scored chunks added to candidate pool                     |\n| Answer    | 9. QA Extraction   | Regex extracts Q/A pair answers from candidate chunks             |\n| Answer    | 10. LLM Generation | Ollama LLM generates final answer from context window             |\n| Answer    | 11. Validation     | Not-found patterns rejected; hallucinations filtered              |"
+  },
+  {
+    "chunk_id": "04553736de40",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "rns rejected; hallucinations filtered              |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 7]\n| Phase       | Action                                                            |\n|:------------|:------------------------------------------------------------------|\n| Index Build | Convert each chunk to float32 embedding vector                    |\n| Index Build | L2-normalise all vectors (faiss.normalize_L2)                     |\n| Index Build | Add to IndexFlatIP (inner product = cosine on normalised vectors) |\n| Index Build | Persist as index.faiss + chunks.txt"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "Index Build | Persist as index.faiss + chunks.txt                               |\n| Query       | Embed user query with same model                                  |\n| Query       | L2-normalise query vector                                         |\n| Query       | Search top-k by inner product similarity (≥ 0.25 threshold)       |\n| Query       | Merge vector results with keyword-scored candidates               |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 8]\n| Model             | Purpose                                  |\n|:------------------|:-----------------------------------------|\n| nomic-embed-text  | Semantic embedding for retrieval         |\n| mxbai-embed-large | Alternative high-quality embedding model |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 9]\n| Endpoint       |   Port | Purpose                                           |\n|:---------------|-------:|:--------------------------------------------------|\n| api/embeddings |  11434 | Generate vector embeddings for chunks and queries |\n| api/generate   |  11434 | Generate natural language answers from context    |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 10]\n| Model       | Purpose                                        |\n|:------------|:-----------------------------------------------|\n| llama3.2:3b | Generate AI responses (lightweight, fast)      |\n| Mistral     | Alternative fast local answer generation model |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 11]\n| Security Feature     | Purpose                                                |\n|:---------------------|:-------------------------------------------------------|\n| Local AI Execution   | Prevent cloud data leakage - all processing on-premise |\n| Context Validation   | Prevent hallucination - answers sourced from PDF only  |\n| Restricted Prompting | LLM instructed to avoid outside knowledge              |\n| Controlled Retrieval | Only PDF chunks used as context - no web lookups       |\n| API Iso"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "d Retrieval | Only PDF chunks used as context - no web lookups       |\n| API Isolation        | Flask API runs on internal network port only           |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 12]\n| Component   | Recommended Spec                        |\n|:------------|:----------------------------------------|\n| RAM         | 16 GB+                                  |\n| CPU         | 8 Cores                                 |\n| GPU         | Optional (accelerates Ollama inference) |\n| Storage     | SSD (fast FAISS index load)             |\n| OS          | Linux / KaliLinux                       |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 13]\n| Tool               | Purpose                                    |\n|:-------------------|:-------------------------------------------|\n| Structured Logging | JSON-formatted logs for machine parsing    |\n| ELK Stack          | Centralized log aggregation and search     |\n| Prometheus         | Metrics collection (latency, error rate)   |\n| Grafana            | Visual dashboards for real-time monitoring |\n| Request Tracing    | End-to-end query trace IDs                 |"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "cing    | End-to-end query trace IDs                 |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 14]\n| Optimization                       | Benefit                                  |\n|:-----------------------------------|:-----------------------------------------|\n| Embedding Normalization            | Better cosine similarity accuracy        |\n| Query Type Detection               | Routes queries to fastest retrieval path |\n| Raw Search Priority                | Improved exact phrase matching speed     |\n| Vector Similarity Threshold (0.25) | Noise reduction in retrieved chunks      |\n| Chunk F"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "milarity Threshold (0.25) | Noise reduction in retrieved chunks      |\n| Chunk Filtering                    | Only high-relevance chunks passed to LLM |\n| Validation Layer                   | Reduces hallucination post-generation    |"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 15]\n| Category         | Enhancement                                            |\n|:-----------------|:-------------------------------------------------------|\n| Authentication   | Multi-user login with role-based access control (RBAC) |\n| Document Support | OCR integration for scanned / image PDFs               |\n| Multilingual     | Multi-language embedding and response support          |\n| Interface        | Voice chatbot interface integration                    |\n| Intelligence     | Document sum"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "bot interface integration                    |\n| Intelligence     | Document summarization module                          |\n| Intelligence     | Conversation memory across sessions                    |\n| Retrieval        | Advanced reranking with cross-encoder models           |\n| Infrastructure   | Kubernetes container orchestration deployment          |\n| Infrastructure   | API gateway integration for enterprise SSO             |"
+  },
+  {
+    "chunk_id": "64665043c142",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "|"
+  },
+  {
+    "chunk_id": "783dbff0b846",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "[TABLE 16]\n| Layer      | Technology                   | Role                                       |\n|:-----------|:-----------------------------|:-------------------------------------------|\n| Ingestion  | pdfplumber + Chunkers        | Extract, clean, and split PDF content      |\n| Embedding  | Ollama + nomic- embed-text   | Generate semantic vector representations   |\n| Storage    | FAISS IndexFlatIP            | Millisecond-speed vector similarity search |\n| Retrieval  | Vector + Keyword Hybrid      |"
+  },
+  {
+    "chunk_id": "4187abdc9e86",
+    "pdf": "PageIndex_doc",
+    "page": "?",
+    "source": "docling_table",
+    "text": "-speed vector similarity search |\n| Retrieval  | Vector + Keyword Hybrid      | High-recall relevant chunk retrieval       |\n| Generation | Ollama + Mistral/phi3        | Context-grounded answer generation         |\n| Validation | Pattern matching + threshold | Hallucination prevention                   |"
   }
 ]

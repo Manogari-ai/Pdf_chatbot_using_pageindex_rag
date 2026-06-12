@@ -21,3 +21,760 @@ Sources:
   - PDF: FRROCHAT_RAG_FACTS | Page: 7 | Type: pymupdf | Score: 0.7062
   - PDF: FRROCHAT_RAG_FACTS | Page: 9 | Type: pymupdf | Score: 0.7008
   - PDF: FRROCHAT_RAG_FACTS | Page: 9 | Type: pymupdf | Score: 0.6497
+
+======================================================================
+[2026-06-10 12:32:48]
+Q: What are the categories for Student Visas
+
+A: The categories for Student Visas (S) are as follows:  
+- **S-1**: Higher education, exchange programs, and skill development in Ayush or Theological studies.  
+- **S-2**: School-level education.  
+- **S-3**: Studies in Yoga, Vedic culture, Indian music/dance, Buddhist studies, or Indian languages.  
+- **S-4**: Research scholars, visiting faculty, and G-20 Talent Visa holders.  
+- **S-5**: Internships in India.  
+- **S-6**: For internships at Indian companies, educational institutions, NGOs, or foreign missions (as per Source 5).  
+
+(Note: S-5 and S-6 both relate to internships, but they are distinct categories in the context provided.)  
+**Citations**: Source 1 (Page 12), Source 5 (Page 31).
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 12 | Type: pymupdf | Score: 0.7327
+  - PDF: QA_for_Bot_Final | Page: 14 | Type: pymupdf | Score: 0.6367
+  - PDF: QA_for_Bot_Final | Page: 14 | Type: pymupdf | Score: 0.6191
+  - PDF: QA_for_Bot_Final | Page: 31 | Type: pymupdf | Score: 0.5965
+  - PDF: QA_for_Bot_Final | Page: 31 | Type: pymupdf | Score: 0.5924
+
+======================================================================
+[2026-06-10 12:55:43]
+Q: whta are the visa types under student visa
+
+A: The Student Visa (S) categories in India are as follows:  
+• **S-1**: Higher education, exchange programs, and skill development in Ayush or Theological studies.  
+• **S-2**: School-level education.  
+• **S-3**: Studies in Yoga, Vedic culture, Indian music/dance, Buddhist studies, or Indian languages.  
+• **S-4**: Research scholars, visiting faculty, and G-20 Talent Visa holders.  
+• **S-5**: For internships in India.  
+
+These categories are detailed on **page 12** of the document.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 12 | Type: pymupdf | Score: 0.5894
+  - PDF: QA_for_Bot_Final | Page: 14 | Type: pymupdf | Score: 0.5875
+  - PDF: QA_for_Bot_Final | Page: 12 | Type: pymupdf | Score: 0.5552
+  - PDF: QA_for_Bot_Final | Page: 31 | Type: pymupdf | Score: 0.5351
+  - PDF: QA_for_Bot_Final | Page: 14 | Type: pymupdf | Score: 0.5215
+
+======================================================================
+[2026-06-10 12:59:26]
+Q: visa type for long term investORS
+
+A: According to page 11, there is a specific visa for long-term investors called the **PRS (Permanent Residency Status)**, designed for foreign investors seeking long-term stay options.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 11 | Type: pymupdf | Score: 0.7151
+  - PDF: QA_for_Bot_Final | Page: 11 | Type: pymupdf | Score: 0.7058
+  - PDF: QA_for_Bot_Final | Page: 62 | Type: pymupdf | Score: 0.5843
+  - PDF: QA_for_Bot_Final | Page: 13 | Type: pymupdf | Score: 0.5664
+  - PDF: QA_for_Bot_Final | Page: 27 | Type: pymupdf | Score: 0.5443
+
+======================================================================
+[2026-06-10 13:02:46]
+Q: who is the controlling authority of coimbatore immigration
+
+A: The controlling authority for the Immigration Check Post (ICP) at Coimbatore (Tamil Nadu) is **FRRO Chennai**.  
+According to page 8 of Source 3.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 9 | Type: pymupdf | Score: 0.6201
+  - PDF: QA_for_Bot_Final | Page: 8 | Type: pymupdf | Score: 0.6126
+  - PDF: QA_for_Bot_Final | Page: 8 | Type: pymupdf | Score: 0.6098
+  - PDF: FRROCHAT_RAG_FACTS | Page: 1 | Type: pymupdf | Score: 0.6010
+  - PDF: QA_for_Bot_Final | Page: 1 | Type: pymupdf | Score: 0.5903
+
+======================================================================
+[2026-06-10 13:12:49]
+Q: do i have to vaccinate to visit india
+
+A: I could not find relevant information in the uploaded documents.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 3 | Type: pymupdf | Score: 0.7020
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6744
+  - PDF: QA_for_Bot_Final | Page: 2 | Type: pymupdf | Score: 0.6729
+  - PDF: FRROCHAT_RAG_FACTS | Page: 4 | Type: pymupdf | Score: 0.6590
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6570
+
+======================================================================
+[2026-06-10 14:20:12]
+Q: Is Kenya a notified country for yellow fever
+
+A: Yes, Kenya is a notified Yellow Fever endemic country. According to Source 1 (Page 3), Kenya is listed among the 30 African countries. Source 2 (Page 6) also explicitly includes Kenya in the list of African nations classified as Yellow Fever endemic. Additionally, Source 3 (Page 6) and Source 4 (Page 6) confirm Kenya's inclusion in the African list of notified countries.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 3 | Type: pymupdf | Score: 0.6907
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6818
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6732
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6657
+  - PDF: FRROCHAT_RAG_FACTS | Page: 7 | Type: pymupdf | Score: 0.6088
+
+======================================================================
+[2026-06-10 14:41:52]
+Q: what is java?
+
+A: I could not find relevant information in the uploaded documents.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 77 | Type: pymupdf | Score: 0.4295
+  - PDF: QA_for_Bot_Final | Page: 77 | Type: pymupdf | Score: 0.3881
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.3858
+  - PDF: QA_for_Bot_Final | Page: 32 | Type: pymupdf | Score: 0.3820
+  - PDF: QA_for_Bot_Final | Page: 33 | Type: pymupdf | Score: 0.3804
+
+======================================================================
+[2026-06-10 14:45:55]
+Q: FRRO Bangalur
+
+A: The FRRO Bangalore jurisdiction includes New Mangalore.  
+According to page 10 of the document.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 19 | Type: pymupdf | Score: 0.5409
+  - PDF: QA_for_Bot_Final | Page: 10 | Type: pymupdf | Score: 0.4872
+  - PDF: QA_for_Bot_Final | Page: 9 | Type: pymupdf | Score: 0.4770
+  - PDF: QA_for_Bot_Final | Page: 30 | Type: pymupdf | Score: 0.4751
+  - PDF: QA_for_Bot_Final | Page: 59 | Type: pymupdf | Score: 0.4641
+
+======================================================================
+[2026-06-10 15:00:33]
+Q: frro contact directory chennai
+
+A: According to Source 2 (Page 74), the FRRO contact details for **Chennai** are as follows:  
+- **In-Charge**: Sh. Krishnaraj, IPS  
+- **Address**: 6th floor, Nikarthil Chambers, Opposite Sarvaram Bio Park, Mini Bypass Road, Arayidathupalam, Kozhikode, Kerala - 673004  
+- **Phone**: 0495-2323550, 0495-2320650  
+- **Email**: frro-clt@nic.in; frrocal@nic.in  
+
+Note: The address listed under "Chennai" appears to correspond to **Kozhikode, Kerala** instead of Chennai. This may be an error in the document.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 74 | Type: pymupdf | Score: 0.5974
+  - PDF: QA_for_Bot_Final | Page: 74 | Type: pymupdf | Score: 0.5898
+  - PDF: QA_for_Bot_Final | Page: 74 | Type: pymupdf | Score: 0.5876
+  - PDF: QA_for_Bot_Final | Page: 75 | Type: pymupdf | Score: 0.5791
+  - PDF: QA_for_Bot_Final | Page: 76 | Type: pymupdf | Score: 0.5717
+
+======================================================================
+[2026-06-10 15:42:46]
+Q: FRRO CONTACT DIRECTORY Chennai
+
+A: I could not find relevant information in the uploaded documents.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 74 | Type: pymupdf | Score: 0.6688
+  - PDF: QA_for_Bot_Final | Page: 74 | Type: pymupdf | Score: 0.6347
+  - PDF: QA_for_Bot_Final | Page: 75 | Type: pymupdf | Score: 0.6225
+  - PDF: QA_for_Bot_Final | Page: 74 | Type: pymupdf | Score: 0.6135
+  - PDF: QA_for_Bot_Final | Page: 8 | Type: pymupdf | Score: 0.6067
+
+======================================================================
+[2026-06-10 15:48:21]
+Q: eta
+
+A: ETA (Electronic Travel Authorization) is an authorization that allows the bearer access into India. It is **not** equivalent to an eVisa; upon entry into India by an Immigration Officer, it becomes an eVisa, which is then stamped on the passport at designated ICPs.  
+
+- **ETA Expiry Date**: The last date allowing entry into India (per Source 2, Page 77).  
+- **Visa Expiry Date**: The last date the visa remains valid (per Source 2, Page 77).  
+
+If arrival at the immigration counter occurs **after the ETA expiry date** due to flight delays, entry may not be permitted unless a **transit visa** is obtained for extended waiting periods (per Source 5, Page 78).  
+
+For transit purposes, a 24-hour stay in the airport is allowed for connecting flights, but longer stays require a transit visa.  
+
+**Citations**:  
+- ETA definition and eVisa distinction: Source 2, Page 77.  
+- Expiry date differences: Source 2, Page 77.  
+- Transit visa rules: Source 5, Page 78.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 77 | Type: pymupdf | Score: 0.5827
+  - PDF: QA_for_Bot_Final | Page: 77 | Type: pymupdf | Score: 0.5799
+  - PDF: QA_for_Bot_Final | Page: 50 | Type: pymupdf | Score: 0.5174
+  - PDF: FRROCHAT_RAG_FACTS | Page: 9 | Type: pymupdf | Score: 0.4915
+  - PDF: QA_for_Bot_Final | Page: 78 | Type: pymupdf | Score: 0.4731
+
+======================================================================
+[2026-06-10 16:00:01]
+Q: i'm a afghanisthan national i would like to start business in india what are the types of visa
+
+A: To start a business in India, as an Afghan national, you should apply for a **Business Visa**. This visa is specifically for individuals visiting India to establish or explore the possibility of setting up an industrial or business venture (Source 1, Page 26). If you are a promoter or majority shareholder of the company, the Business Visa is the correct category (Source 2, Page 39). 
+
+If you are working for a company in India (e.g., as an employee), an **Employment Visa** would apply, but this is not relevant for starting a business. The **E-3 Visa** (Employment) is for work-related activities, including voluntary work, but not for business establishment (Source 5, Page 39). 
+
+Always ensure compliance with immigration regulations and consult official guidelines for specific eligibility criteria.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 26 | Type: pymupdf | Score: 0.6384
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.6225
+  - PDF: QA_for_Bot_Final | Page: 38 | Type: pymupdf | Score: 0.6059
+  - PDF: QA_for_Bot_Final | Page: 14 | Type: pymupdf | Score: 0.6017
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.6003
+
+======================================================================
+[2026-06-10 17:45:17]
+Q: RAG system architecture
+
+A: The RAG system architecture, as described in the documents, combines **semantic vector search** using **FAISS** with **local Large Language Models (LLMs)** via **Ollama**. The deployment follows a **lightweight local architecture** where:  
+- The **client** interacts through a **browser interface**.  
+- A **Flask backend server** (running on port 8003) handles **PDF ingestion** and **user query processing**.  
+- The backend connects to the **Ollama AI engine** (port 11434) for generating AI-based responses.  
+
+This setup enables efficient retrieval and generation, leveraging both document data and model intelligence. (Citations: Page 4 [Source 2], Page 8 [Source 5]).
+
+Sources:
+  - PDF: PageIndex_doc | Page: 20 | Type: pymupdf | Score: 0.6125
+  - PDF: PageIndex_doc | Page: 4 | Type: pymupdf | Score: 0.5825
+  - PDF: PageIndex_doc | Page: 24 | Type: pymupdf | Score: 0.5780
+  - PDF: PageIndex_doc | Page: 8 | Type: pymupdf | Score: 0.5724
+  - PDF: PageIndex_doc | Page: 15 | Type: pymupdf | Score: 0.5704
+
+======================================================================
+[2026-06-10 17:50:28]
+Q: PDF QA Workflow
+
+A: The PDF QA workflow involves the following steps:  
+1. **PDF Upload**: Users upload PDFs via the `/upload_pdf` endpoint, triggering the `process_pdfs()` function to extract and process document content (Source 3, Page 13).  
+2. **FAISS Indexing**: `ingest.py` builds a FAISS vector database from extracted PDF content (Source 2, Page 9; Source 5, Page 3).  
+3. **Query Handling**: When a chat query is received, `app.py` routes it to `rag.py`'s `ask()` function, which executes a pipeline including:  
+   - **Direct QA**: Keyword-based retrieval.  
+   - **Exact Entry/Section**: Precise document section matching.  
+   - **Vector Search**: Semantic retrieval using FAISS embeddings.  
+   - **LLM Fallback**: Generates answers if retrieval methods fail (Source 2, Page 9).  
+4. **Answer Delivery**: The system returns a JSON-formatted answer via the API (Source 2, Page 9).  
+
+This workflow ensures secure, enterprise-grade PDF-based question answering with strict validation to prevent hallucinations (Source 4, Page 3).
+
+Sources:
+  - PDF: PageIndex_doc | Page: 7 | Type: pymupdf | Score: 0.6280
+  - PDF: PageIndex_doc | Page: 9 | Type: pymupdf | Score: 0.5862
+  - PDF: PageIndex_doc | Page: 13 | Type: pymupdf | Score: 0.5829
+  - PDF: PageIndex_doc | Page: 3 | Type: pymupdf | Score: 0.5797
+  - PDF: PageIndex_doc | Page: 3 | Type: pymupdf | Score: 0.5757
+
+======================================================================
+[2026-06-10 18:00:34]
+Q: What is an ETA
+
+A: According to page 77, an ETA (Electronic Travel Authorization) is an authorization that allows the bearer access into the issuing country (India). It is explicitly stated that ETA is NOT an eVisa; however, when the bearer is allowed entry into India by an Immigration Officer, it becomes an eVisa, which is then stamped on the passport at designated ICPs upon production of a valid ETA.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 77 | Type: pymupdf | Score: 0.6088
+  - PDF: QA_for_Bot_Final | Page: 77 | Type: pymupdf | Score: 0.6056
+  - PDF: QA_for_Bot_Final | Page: 78 | Type: pymupdf | Score: 0.4797
+  - PDF: QA_for_Bot_Final | Page: 16 | Type: pymupdf | Score: 0.3857
+  - PDF: QA_for_Bot_Final | Page: 47 | Type: pymupdf | Score: 0.3660
+
+======================================================================
+[2026-06-11 12:38:00]
+Q: List all tables found
+
+A: The following tables were found in the provided context:  
+
+1. **TABLE 5** (Source 3):  
+   | Module        | File       | Responsibility                                           |  
+   |:--------------|:-----------|:---------------------------------------------------------|  
+   | API Server    | app.py     | Flask REST API - upload and chat endpoints               |  
+   | PDF Ingestion | ingest.py  | PDF parsing, chunking, and embedding generation          |  
+   | RAG Engine    | rag.py     | Vector search, keyword search, and LLM answer generation |  
+   | Frontend      | templates/ | HTML/CSS/JS chat and...                                 |  
+
+2. **TABLE 9** (Source 4):  
+   | Endpoint       |   Port | Purpose                                           |  
+   |:---------------|-------:|:--------------------------------------------------|  
+   | api/embeddings |  11434 | Generate vector embeddings for chunks and queries |  
+   | api/generate   |  11434 | Generate natural language answers from context    |  
+
+3. **TABLE 8** (Source 5):  
+   | Model             | Purpose                                  |  
+   |:------------------|:-----------------------------------------|  
+   | nomic-embed-text  | Semantic embedding for retrieval         |  
+   | mxbai-embed-large | Alternative high-quality embedding model |  
+
+Note: Source 2 mentions a table titled "cing | End-to-end query trace IDs |" but no data is provided.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.5017
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4705
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4583
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4573
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4541
+
+======================================================================
+[2026-06-11 12:45:15]
+Q: Summarise this document
+
+A: I could not find relevant information in the uploaded documents. The provided context includes empty tables, fragmented text, and incomplete references, but no coherent content or data to summarize.
+
+Sources:
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.5285
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.5214
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.5145
+  - PDF: QA_for_Bot_Final | Page: 50 | Type: pymupdf | Score: 0.5081
+  - PDF: QA_for_Bot_Final | Page: 12 | Type: pymupdf | Score: 0.4990
+
+======================================================================
+[2026-06-11 12:54:50]
+Q: What are the main topics?
+
+A: The main topics covered in the provided documents include:  
+- **FAISS Vector Database Workflow** (Page 9, Source 1)  
+- **Oll. Integration** (Page 10, Source 1)  
+- **API Flow Architecture** (Page 11, Source 1)  
+- **Security Architecture** (Page 12, Source 1)  
+- **Deployment Architecture** (Page 13, Source 1)  
+- **Monitoring and Logging** (Page 14, Source 1)  
+- **Performance Optimization** (Page 15, Source 1)  
+- **Folder Structure** (Page 16, Source 1)  
+- **Future Enhancements** (Page 17, Source 1)  
+- **Technology Stack** (Source 3): Python, Flask, FAISS, Ollama, and nomic-em (partial).  
+- **Frontend Components** (Source 5): HTML/CSS/JS chat and upload UI.  
+
+These topics focus on system architecture, integration, and implementation details for a technical project.
+
+Sources:
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4793
+  - PDF: PageIndex_doc | Page: 2 | Type: pymupdf | Score: 0.4762
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4655
+  - PDF: QA_for_Bot_Final | Page: 78 | Type: pymupdf | Score: 0.4655
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4641
+
+======================================================================
+[2026-06-11 14:28:48]
+Q: yellow fever person allowed in india
+
+A: I could not find relevant information in the uploaded documents.
+
+Sources:
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6716
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6593
+  - PDF: FRROCHAT_RAG_FACTS | Page: 4 | Type: pymupdf | Score: 0.6525
+  - PDF: FRROCHAT_RAG_FACTS | Page: 7 | Type: pymupdf | Score: 0.6400
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6379
+
+======================================================================
+[2026-06-11 14:38:53]
+Q: FRRO chennai who is the senior officer
+
+A: I could not find relevant information in the uploaded documents.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 10 | Type: pymupdf | Score: 0.5001
+  - PDF: QA_for_Bot_Final | Page: 2 | Type: pymupdf | Score: 0.4925
+  - PDF: QA_for_Bot_Final | Page: 8 | Type: pymupdf | Score: 0.4832
+  - PDF: FRROCHAT_RAG_FACTS | Page: 4 | Type: pymupdf | Score: 0.4767
+  - PDF: QA_for_Bot_Final | Page: 19 | Type: pymupdf | Score: 0.4691
+
+======================================================================
+[2026-06-11 14:44:36]
+Q: yellow fever
+
+A: According to the provided documents:  
+- **43 countries** are classified as Yellow Fever endemic, divided into **30 in Africa** and **13 in South America** (Source 2, 3, 4).  
+- **Africa** includes: Angola, Benin, Burkina Faso, Burundi, Cameroon, Central African Republic, Chad, Congo, Cote d'Ivoire, Democratic Republic of Congo, Equatorial Guinea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea Bissau, Kenya, Liberia, Mali, Mauritania, Niger, Nigeria, Rwanda, Senegal, Sierra Leone, Somalia, South Sudan, Sudan, Tanzania, Uganda, Zambia, Zimbabwe (partial list from Source 2 and 3).  
+- **South America** includes: Argentina, Bolivia, Brazil, Colombia, Ecuador, French Guiana, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela (partial list from Source 3 and 5).  
+- The **official source** for updated information is the **International Health Port Health Organization (IHPHO)** website (Source 5).  
+- A verified Yellow Fever vaccination certificate marks the visa with an endorsement: *"Valid Yellow Fever Vaccination Certificate Checked"* (Source 2).  
+
+For precise compliance, travelers must check the IHPHO list and ensure vaccination certificates are verified.
+
+Sources:
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6028
+  - PDF: QA_for_Bot_Final | Page: 3 | Type: pymupdf | Score: 0.5807
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.5793
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.5708
+  - PDF: FRROCHAT_RAG_FACTS | Page: 7 | Type: pymupdf | Score: 0.5703
+
+======================================================================
+[2026-06-11 14:47:54]
+Q: yellow fever person allowed in india
+
+A: I could not find relevant information in the uploaded documents.
+
+Sources:
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6716
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6593
+  - PDF: FRROCHAT_RAG_FACTS | Page: 4 | Type: pymupdf | Score: 0.6525
+  - PDF: FRROCHAT_RAG_FACTS | Page: 7 | Type: pymupdf | Score: 0.6400
+  - PDF: FRROCHAT_RAG_FACTS | Page: 5 | Type: pymupdf | Score: 0.6379
+
+======================================================================
+[2026-06-11 14:51:16]
+Q: Is Kenya a notified country for yellow fever
+
+A: Yes, Kenya is a notified Yellow Fever endemic country. According to page 6 of Source 2, Kenya is listed among the African countries recognized as Yellow Fever endemic regions under international health regulations. Similarly, Source 3 and Source 4 also include Kenya in their lists of African Yellow Fever endemic countries.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 3 | Type: pymupdf | Score: 0.6907
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6818
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6732
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6657
+  - PDF: FRROCHAT_RAG_FACTS | Page: 7 | Type: pymupdf | Score: 0.6088
+
+======================================================================
+[2026-06-11 15:15:24]
+Q: Technical specifications for biometric collection
+
+A: The technical specifications for biometric collection in India are governed by the Central Government and defined by the Ministry of Home Affairs, which periodically updates them. These specifications are also issued by the Bureau of Immigration. For the most current details, refer to the Ministry of Home Affairs website ([www.mha.gov.in](www.mha.gov.in)).  
+- **Source 1 (Page 4)**: Biometrics are captured according to Central Government specifications, with updates available via the Ministry of Home Affairs.  
+- **Source 2 (Page 9)**: Technical specs are prescribed by the Central Government and managed by the Ministry of Home Affairs.  
+- **Source 5 (Page 9)**: Technical standards are issued by the Bureau of Immigration and the Ministry of Home Affairs.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 4 | Type: pymupdf | Score: 0.6091
+  - PDF: FRROCHAT_RAG_FACTS | Page: 9 | Type: pymupdf | Score: 0.6058
+  - PDF: FRROCHAT_RAG_FACTS | Page: 8 | Type: pymupdf | Score: 0.5307
+  - PDF: FRROCHAT_RAG_FACTS | Page: 8 | Type: pymupdf | Score: 0.5281
+  - PDF: FRROCHAT_RAG_FACTS | Page: 9 | Type: pymupdf | Score: 0.5274
+
+======================================================================
+[2026-06-11 15:28:16]
+Q: Summarise this document
+
+A: The document contains a conclusion section (Source 1, page ?) and references to NGOs (Source 5, page 12). It also mentions a list of specific industries (Source 3, page 39) and a technical term related to a system (Source 4, page 50, content unspecified). No further details are provided in the context. 
+
+**Citations:**  
+- Conclusion: Source 1  
+- NGOs: Source 5, page 12  
+- Industry list: Source 3, page 39  
+- Technical term: Source 4, page 50 (content unclear)
+
+Sources:
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.5285
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.5214
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.5145
+  - PDF: QA_for_Bot_Final | Page: 50 | Type: pymupdf | Score: 0.5081
+  - PDF: QA_for_Bot_Final | Page: 12 | Type: pymupdf | Score: 0.4990
+
+======================================================================
+[2026-06-11 15:37:36]
+Q: What are the main topics?
+
+A: The main topics covered in the documents include:  
+- **FAISS Vector Database Workflow** (Page 9, Source 1; Page 9, Source 2)  
+- **Ollama Integration** (Page 10, Source 1; Page 10, Source 2)  
+- **API Flow Architecture** (Page 11, Source 1; Page 11, Source 2)  
+- **Security Architecture** (Page 12, Source 1; Page 12, Source 2)  
+- **Deployment Architecture** (Page 13, Source 1; Page 13, Source 2)  
+- **Monitoring and Logging** (Page 14, Source 1; Page 14, Source 2)  
+- **Performance Optimization** (Page 15, Source 1; Page 15, Source 2)  
+- **Folder Structure** (Page 16, Source 1; Page 16, Source 2)  
+- **Technology Stack** (Source 3: Python, Flask, FAISS, Ollama)  
+- **Frontend Development** (Source 5: HTML/CSS/JS chat and upload UI)  
+
+These topics focus on system architecture, integration, and technical implementation.
+
+Sources:
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4793
+  - PDF: PageIndex_doc | Page: 2 | Type: pymupdf | Score: 0.4762
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4655
+  - PDF: QA_for_Bot_Final | Page: 78 | Type: pymupdf | Score: 0.4655
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4641
+
+======================================================================
+[2026-06-11 15:53:00]
+Q: List all tables found
+
+A: The following tables were found in the provided context:  
+
+1. **Table 5** (Source 3):  
+   | Module        | File       | Responsibility                                           |  
+   |:--------------|:-----------|:---------------------------------------------------------|  
+   | API Server    | app.py     | Flask REST API - upload and chat endpoints               |  
+   | PDF Ingestion | ingest.py  | PDF parsing, chunking, and embedding generation          |  
+   | RAG Engine    | rag.py     | Vector search, keyword search, and LLM answer generation |  
+   | Frontend      | templates/ | HTML/CSS/JS chat and...                                 |  
+
+2. **Table 9** (Source 4):  
+   | Endpoint       |   Port | Purpose                                           |  
+   |:---------------|-------:|:--------------------------------------------------|  
+   | api/embeddings |  11434 | Generate vector embeddings for chunks and queries |  
+   | api/generate   |  11434 | Generate natural language answers from context    |  
+
+3. **Table 8** (Source 5):  
+   | Model             | Purpose                                  |  
+   |:------------------|:-----------------------------------------|  
+   | nomic-embed-text  | Semantic embedding for retrieval         |  
+   | mxbai-embed-large | Alternative high-quality embedding model |  
+
+4. **Table 2** (Source 2):  
+   | cing | End-to-end query trace IDs |  
+   *(Note: No data rows provided in the context.)*  
+
+Each table is cited based on its source.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.5017
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4705
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4583
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4573
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4541
+
+======================================================================
+[2026-06-11 15:59:02]
+Q: Is Kenya a notified country for yellow fever
+
+A: Yes, Kenya is a notified Yellow Fever endemic country. According to the documents, Kenya is listed among the 30 African countries recognized as Yellow Fever endemic regions under international health regulations (Source 1, Source 2, Source 3, and Source 4).
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 3 | Type: pymupdf | Score: 0.6907
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6818
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6732
+  - PDF: FRROCHAT_RAG_FACTS | Page: 6 | Type: pymupdf | Score: 0.6657
+  - PDF: FRROCHAT_RAG_FACTS | Page: 7 | Type: pymupdf | Score: 0.6088
+
+======================================================================
+[2026-06-11 16:04:19]
+Q: What does page 1 say?
+
+A: According to page 1, the document introduces the **RAG System** as an "AI-Powered PDF Question Answering Platform" with key components: PDF Embedding, FAISS, and AI Answer. It highlights the system's features as **Fast, Accurate, and Offline AI**. The technology stack includes **Python, Flask, FAISS, and Ollama**, developed by the **OPEN TECHNOLOGY GROUP (OTG)** under the **National Informatics Centre (NIC)**.
+
+Sources:
+  - PDF: PageIndex_doc | Page: 2 | Type: pymupdf | Score: 0.5055
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4840
+  - PDF: PageIndex_doc | Page: 5 | Type: pymupdf | Score: 0.4806
+  - PDF: PageIndex_doc | Page: 1 | Type: pymupdf | Score: 0.4758
+  - PDF: PageIndex_doc | Page: 10 | Type: pymupdf | Score: 0.4699
+
+======================================================================
+[2026-06-11 16:58:08]
+Q: tourist visa
+
+A: The Tourist Visa (T) in India is divided into two types:  
+- **T-1**: For sightseeing, recreation, visiting friends/relatives, short-term yoga, or casual courses (under 6 months) that do not result in a formal degree.  
+- **T-2**: Specifically for foreign nationals participating in mountaineering expeditions.  
+
+**Key rules**:  
+1. **Duration**: The maximum aggregate stay in a single calendar year (on a regular Tourist Visa, e-Tourist Visa, or both) cannot exceed **180 days** (Source 3, Page 33).  
+2. **Non-extendable**: Tourist and e-Tourist Visas are strictly non-extendable; you must depart before validity expires (Source 2, Page 34).  
+3. **Group Visa**: Groups of 4 or more through a recognized Travel Agency may qualify for a **Group Tourist Visa** (Source 3, Page 33).  
+4. **Conversion**: Conversion to a Student or Work Visa is not permitted while in India; applicants must leave and reapply (Source 2, Page 34).  
+
+For non-business/non-academic visits (e.g., sightseeing, recreation, or visiting friends/relatives), the Tourist Visa is the correct choice (Source 5, Page 14).
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 12 | Type: pymupdf | Score: 0.6217
+  - PDF: QA_for_Bot_Final | Page: 34 | Type: pymupdf | Score: 0.6085
+  - PDF: QA_for_Bot_Final | Page: 33 | Type: pymupdf | Score: 0.5981
+  - PDF: QA_for_Bot_Final | Page: 13 | Type: pymupdf | Score: 0.5971
+  - PDF: QA_for_Bot_Final | Page: 14 | Type: pymupdf | Score: 0.5958
+
+======================================================================
+[2026-06-11 17:03:42]
+Q: what is the procedure to change the visa type after arriving to india
+
+A: To change your visa type after arriving in India, you must apply through the **e-FRRO portal** (https://indianfrro.gov.in/eservices/home.jsp) and meet the following criteria:  
+1. **Valid Current Visa**: The application must be submitted while your current visa is still valid.  
+2. **Eligibility Criteria**: You must meet the specific requirements for the new visa category (e.g., medical necessity for a Medical Visa).  
+3. **Justified Application**: The request must be justified, such as for extended medical treatment or organ transplant scenarios.  
+
+For medical visa conversions, apply if:  
+- Treatment exceeds the original visa’s allowed stay duration, or  
+- Organ transplant is required.  
+
+All conversions are subject to terms set by the Ministry of Home Affairs (MHA).  
+
+**Sources**:  
+- Page 16: Application via e-FRRO portal.  
+- Page 63: Eligibility criteria and validity of current visa.  
+- Page 68: Medical visa conversion scenarios and e-FRRO portal.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 16 | Type: pymupdf | Score: 0.7003
+  - PDF: QA_for_Bot_Final | Page: 68 | Type: pymupdf | Score: 0.6417
+  - PDF: QA_for_Bot_Final | Page: 63 | Type: pymupdf | Score: 0.6248
+  - PDF: QA_for_Bot_Final | Page: 63 | Type: pymupdf | Score: 0.6221
+  - PDF: QA_for_Bot_Final | Page: 68 | Type: pymupdf | Score: 0.6195
+
+======================================================================
+[2026-06-11 17:11:26]
+Q: who can apply for oci card
+
+A: Individuals eligible to apply for an OCI card include:  
+1. **Foreign nationals of full age and capacity** who were Indian citizens on or after January 26, 1950 (Source 1, Page 16).  
+2. **Children of such individuals** (Source 1, Page 16).  
+3. **Spouses of Indian citizens or OCI cardholders** with a registered marriage lasting at least two years (Source 4, Page 17).  
+4. **Minor children** of eligible applicants (Source 4, Page 17).  
+
+**Exclusions**: Applicants with ancestry in Pakistan or Bangladesh (Source 3, Page 17).  
+
+For detailed requirements, refer to the Registration Authority section on [ociservices.gov.in](https://ociservices.gov.in) (Source 2, Page 20).
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 16 | Type: pymupdf | Score: 0.7270
+  - PDF: QA_for_Bot_Final | Page: 20 | Type: pymupdf | Score: 0.7005
+  - PDF: QA_for_Bot_Final | Page: 17 | Type: pymupdf | Score: 0.6860
+  - PDF: QA_for_Bot_Final | Page: 17 | Type: pymupdf | Score: 0.6808
+  - PDF: QA_for_Bot_Final | Page: 16 | Type: pymupdf | Score: 0.6793
+
+======================================================================
+[2026-06-11 17:16:18]
+Q: should i have to register with FRRO if i have an oci card
+
+A: No, you do not need to register with the FRRO if you have an OCI card. OCI cardholders are explicitly exempt from this requirement, regardless of their duration of stay in India. 
+
+**Citations:**  
+- According to page 19 (Source 1 and Source 2).  
+- Page 61 (Source 3) also confirms OCI cardholders are exempt.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 19 | Type: pymupdf | Score: 0.6647
+  - PDF: QA_for_Bot_Final | Page: 19 | Type: pymupdf | Score: 0.6609
+  - PDF: QA_for_Bot_Final | Page: 61 | Type: pymupdf | Score: 0.6344
+  - PDF: QA_for_Bot_Final | Page: 70 | Type: pymupdf | Score: 0.6293
+  - PDF: QA_for_Bot_Final | Page: 17 | Type: pymupdf | Score: 0.6283
+
+======================================================================
+[2026-06-11 17:23:00]
+Q: What are the main topics?
+
+A: The main topics covered in the provided documents include:  
+- **FAISS Vector Database Workflow** (Page 9, Source 1)  
+- **Ollama Integration** (Page 10, Source 1)  
+- **API Flow Architecture** (Page 11, Source 1)  
+- **Security Architecture** (Page 12, Source 1)  
+- **Deployment Architecture** (Page 13, Source 1)  
+- **Monitoring and Logging** (Page 14, Source 1)  
+- **Performance Optimization** (Page 15, Source 1)  
+- **Folder Structure** (Page 16, Source 1)  
+- **Future Enhancements** (Page 17, Source 1)  
+- **Technology Stack** (Source 3): Python, Flask, FAISS, Ollama, and nomic-em (partial).  
+- **System Workflow** and **Enterprise Architecture** (Source 2).  
+
+These topics focus on technical implementation, architecture, and project structure. The visa-related content in Source 4 is unrelated to the main topics.
+
+Sources:
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4793
+  - PDF: PageIndex_doc | Page: 2 | Type: pymupdf | Score: 0.4762
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4655
+  - PDF: QA_for_Bot_Final | Page: 78 | Type: pymupdf | Score: 0.4655
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4641
+
+======================================================================
+[2026-06-11 17:39:35]
+Q: How many FRROs are there and in which cities?
+
+A: There are **15 FRROs** in the following cities:  
+1. Ahmedabad  
+2. Amritsar  
+3. Bangalore  
+4. Calicut  
+5. Chandigarh  
+6. Chennai  
+7. Cochin  
+8. Delhi  
+9. Guwahati  
+10. Hyderabad  
+11. Jaipur  
+12. Kolkata  
+13. Lucknow  
+14. Mumbai  
+15. Trivandrum  
+
+This information is consistent across multiple sources (e.g., Source 2, Page 2; Source 4, Page 3).
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 59 | Type: pymupdf | Score: 0.6584
+  - PDF: QA_for_Bot_Final | Page: 2 | Type: pymupdf | Score: 0.6397
+  - PDF: QA_for_Bot_Final | Page: 60 | Type: pymupdf | Score: 0.6349
+  - PDF: FRROCHAT_RAG_FACTS | Page: 3 | Type: pymupdf | Score: 0.6310
+  - PDF: QA_for_Bot_Final | Page: 10 | Type: pymupdf | Score: 0.6005
+
+======================================================================
+[2026-06-12 11:07:25]
+Q: List all tables found
+
+A: The following tables were found in the provided context:  
+
+1. **[Source 2 | PDF: PageIndex_doc | Page: ?]**  
+   - Title: "cing | End-to-end query trace IDs"  
+   - (Note: The title appears incomplete or possibly corrupted.)  
+
+2. **[Source 3 | PDF: PageIndex_doc | Page: ?]**  
+   - **TABLE 5**  
+     | Module        | File       | Responsibility                                           |  
+     |:--------------|:-----------|:---------------------------------------------------------|  
+     | API Server    | app.py     | Flask REST API - upload and chat endpoints               |  
+     | PDF Ingestion | ingest.py  | PDF parsing, chunking, and embedding generation          |  
+     | RAG Engine    | rag.py     | Vector search, keyword search, and LLM answer generation |  
+     | Frontend      | templates/ | HTML/CSS/JS chat and... (truncated)                      |  
+
+3. **[Source 4 | PDF: PageIndex_doc | Page: ?]**  
+   - **TABLE 9**  
+     | Endpoint       |   Port | Purpose                                           |  
+     |:---------------|-------:|:--------------------------------------------------|  
+     | api/embeddings |  11434 | Generate vector embeddings for chunks and queries |  
+     | api/generate   |  11434 | Generate natural language answers from context    |  
+
+4. **[Source 5 | PDF: PageIndex_doc | Page: ?]**  
+   - **TABLE 8**  
+     | Model             | Purpose                                  |  
+     |:------------------|:-----------------------------------------|  
+     | nomic-embed-text  | Semantic embedding for retrieval         |  
+     | mxbai-embed-large | Alternative high-quality embedding model |  
+
+No page numbers are available for Sources 2–5.
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 39 | Type: pymupdf | Score: 0.5017
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4705
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4583
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4573
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4541
+
+======================================================================
+[2026-06-12 11:09:45]
+Q: How many FRROs are there and in which cities
+
+A: There are **15 FRROs** in the following cities:  
+Ahmedabad, Amritsar, Bangalore, Calicut, Chandigarh, Chennai, Cochin, Delhi, Guwahati, Hyderabad, Jaipur, Kolkata, Lucknow, Mumbai, and Trivandrum.  
+
+This information is consistent across multiple sources (e.g., Source 2, Source 4).
+
+Sources:
+  - PDF: QA_for_Bot_Final | Page: 59 | Type: pymupdf | Score: 0.6516
+  - PDF: QA_for_Bot_Final | Page: 2 | Type: pymupdf | Score: 0.6306
+  - PDF: QA_for_Bot_Final | Page: 60 | Type: pymupdf | Score: 0.6250
+  - PDF: FRROCHAT_RAG_FACTS | Page: 3 | Type: pymupdf | Score: 0.6247
+  - PDF: QA_for_Bot_Final | Page: 10 | Type: pymupdf | Score: 0.5876
+
+======================================================================
+[2026-06-12 11:17:48]
+Q: What are the main topics
+
+A: The main topics covered in the document include:  
+- Executive Summary (Page 2)  
+- Project Overview (Page 2)  
+- Objectives (Page 2)  
+- Technology Stack (Page 2)  
+- System Workflow (Page 2)  
+- Enterprise Architecture (Page 2)  
+- Module Explanation (Page 2)  
+- RAG Pipeline Explanation (Page 2)  
+- FAISS Vector Database Workflow (Page 9, Source 2)  
+- Ollama Integration (Page 10, Source 2)  
+- API Flow Architecture (Page 11, Source 2)  
+- Security Architecture (Page 12, Source 2)  
+- Deployment Architecture (Page 13, Source 2)  
+- Monitoring and Logging (Page 14, Source 2)  
+- Performance Optimization (Page 15, Source 2)  
+- Folder Structure (Page 16, Source 2)  
+- Future Enhancements (Page 17, Source 2)  
+- Final Output / Result Conclusion (Page 18, Source 2)  
+- Conclusion (Page 19, Source 2)  
+
+These sections outline the system's architecture, technology stack, workflows, and operational considerations.
+
+Sources:
+  - PDF: PageIndex_doc | Page: 2 | Type: pymupdf | Score: 0.4536
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4523
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4514
+  - PDF: PageIndex_doc | Page: ? | Type: docling_table | Score: 0.4460
+  - PDF: QA_for_Bot_Final | Page: 78 | Type: pymupdf | Score: 0.4453
